@@ -1,0 +1,5 @@
+{
+  "name": "PharmaFlow POS",
+  "description": "Um sistema profissional de gestão e vendas para farmácias com controle de stock, PDV, relatórios e análise inteligente via Gemini AI.",
+  "requestFramePermissions": []
+}
